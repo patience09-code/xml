@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Sitemap">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Home -->
+        <mxCell id="home" value="Home" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Main Pages -->
+        <mxCell id="about" value="About" vertex="1" parent="1">
+          <mxGeometry x="100" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="salons" value="Salons" vertex="1" parent="1">
+          <mxGeometry x="300" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="services" value="Services" vertex="1" parent="1">
+          <mxGeometry x="500" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="bookings" value="Bookings" vertex="1" parent="1">
+          <mxGeometry x="700" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="contact" value="Contact" vertex="1" parent="1">
+          <mxGeometry x="900" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Salons Subpages -->
+        <mxCell id="all" value="All Salons" vertex="1" parent="1">
+          <mxGeometry x="260" y="220" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="featured" value="Featured" vertex="1" parent="1">
+          <mxGeometry x="400" y="220" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="nearby" value="Nearby" vertex="1" parent="1">
+          <mxGeometry x="260" y="300" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="details" value="Salon Details" vertex="1" parent="1">
+          <mxGeometry x="400" y="300" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Services Subpages -->
+        <mxCell id="hair" value="Hair" vertex="1" parent="1">
+          <mxGeometry x="500" y="220" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="makeup" value="Makeup" vertex="1" parent="1">
+          <mxGeometry x="640" y="220" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="nails" value="Nails" vertex="1" parent="1">
+          <mxGeometry x="500" y="300" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="skin" value="Skincare" vertex="1" parent="1">
+          <mxGeometry x="640" y="300" width="120" height="50" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>s
